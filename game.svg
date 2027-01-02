@@ -9,14 +9,14 @@
     .score-txt { fill: var(--score-color); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: bold; }
     .heart { fill: #ff6b6b; }
     .ball-node { fill: #39d353; }
-    .ball-container { animation: ball-motion 0.6s linear infinite; }
-    .paddle-container { animation: paddle-motion 0.6s linear infinite; }
-    .roll-d100 { animation: score-d100 0.6s linear infinite; }
-    .roll-d10 { animation: score-d10 0.6s linear infinite; }
-    .roll-d1 { animation: score-d1 0.6s linear infinite; }
-    .heart-1 { animation: heart-life-1 0.6s linear infinite; }
-    .heart-2 { animation: heart-life-2 0.6s linear infinite; }
-    .heart-3 { animation: heart-life-3 0.6s linear infinite; }
+    .ball-container { animation: ball-motion 1.3s linear infinite; }
+    .paddle-container { animation: paddle-motion 1.3s linear infinite; }
+    .roll-d100 { animation: score-d100 1.3s linear infinite; }
+    .roll-d10 { animation: score-d10 1.3s linear infinite; }
+    .roll-d1 { animation: score-d1 1.3s linear infinite; }
+    .heart-1 { animation: heart-life-1 1.3s linear infinite; }
+    .heart-2 { animation: heart-life-2 1.3s linear infinite; }
+    .heart-3 { animation: heart-life-3 1.3s linear infinite; }
     .synthwave-grid { animation: neon-fade 3.2s ease-in-out infinite; }
     @keyframes flame-flicker { 0% { transform: scaleY(0.75); opacity: 0.8; } 100% { transform: scaleY(1.35); opacity: 1; } }
     @keyframes spark-drift { 0% { transform: translateY(0px) scale(0.7); opacity: 1; } 100% { transform: translateY(8px) scale(1.3); opacity: 0; } }
@@ -27,111 +27,151 @@
     @keyframes matrix-stream { 0% { transform: translateY(0); } 100% { transform: translateY(340px); } }
     @keyframes sakura-flutter { 0% { transform: translate(0,-20px) rotate(0deg); opacity: 0; } 10% { opacity: 0.9; } 50% { transform: translate(28px,150px) rotate(180deg); } 90% { opacity: 0.9; } 100% { transform: translate(-12px,320px) rotate(360deg); opacity: 0; } }
     @keyframes ball-motion {
-      0.0% { transform: translate(162.7px, 247px); }
-      7.14% { transform: translate(162.7px, 247px); }
-      14.29% { transform: translate(162.7px, 247px); }
-      21.43% { transform: translate(162.7px, 247px); }
-      28.57% { transform: translate(162.7px, 247px); }
-      35.71% { transform: translate(162.7px, 247px); }
-      42.86% { transform: translate(162.7px, 247px); }
-      50.0% { transform: translate(162.7px, 247px); }
-      57.14% { transform: translate(162.7px, 247px); }
-      64.29% { transform: translate(162.7px, 247px); }
-      71.43% { transform: translate(162.7px, 247px); }
-      78.57% { transform: translate(162.7px, 247px); }
-      85.71% { transform: translate(162.7px, 247px); }
-      92.86% { transform: translate(162.7px, 247px); }
-      100.0% { transform: translate(162.7px, 247px); }
+      0.0% { transform: translate(342.5px, 240.7px); }
+      2.94% { transform: translate(344.0px, 234.4px); }
+      5.88% { transform: translate(345.6px, 228.1px); }
+      8.82% { transform: translate(347.2px, 221.8px); }
+      11.76% { transform: translate(348.8px, 215.5px); }
+      14.71% { transform: translate(350.3px, 209.2px); }
+      17.65% { transform: translate(351.9px, 202.9px); }
+      20.59% { transform: translate(353.5px, 196.6px); }
+      23.53% { transform: translate(355.1px, 190.2px); }
+      26.47% { transform: translate(356.6px, 183.9px); }
+      29.41% { transform: translate(358.2px, 177.6px); }
+      32.35% { transform: translate(359.8px, 171.3px); }
+      35.29% { transform: translate(361.4px, 165.0px); }
+      38.24% { transform: translate(362.9px, 158.7px); }
+      41.18% { transform: translate(364.5px, 152.4px); }
+      44.12% { transform: translate(366.1px, 146.1px); }
+      47.06% { transform: translate(367.7px, 139.8px); }
+      50.0% { transform: translate(369.3px, 133.5px); }
+      52.94% { transform: translate(370.8px, 127.2px); }
+      55.88% { transform: translate(372.4px, 120.9px); }
+      58.82% { transform: translate(372.4px, 120.9px); }
+      61.76% { transform: translate(372.4px, 120.9px); }
+      64.71% { transform: translate(372.4px, 120.9px); }
+      67.65% { transform: translate(372.4px, 120.9px); }
+      70.59% { transform: translate(372.4px, 120.9px); }
+      73.53% { transform: translate(372.4px, 120.9px); }
+      76.47% { transform: translate(372.4px, 120.9px); }
+      79.41% { transform: translate(372.4px, 120.9px); }
+      82.35% { transform: translate(372.4px, 120.9px); }
+      85.29% { transform: translate(372.4px, 120.9px); }
+      88.24% { transform: translate(372.4px, 120.9px); }
+      91.18% { transform: translate(372.4px, 120.9px); }
+      94.12% { transform: translate(372.4px, 120.9px); }
+      97.06% { transform: translate(372.4px, 120.9px); }
+      100.0% { transform: translate(372.4px, 120.9px); }
     }
     @keyframes paddle-motion {
-      0.0% { transform: translate(125.2px, 255px); }
-      7.14% { transform: translate(125.2px, 255px); }
-      14.29% { transform: translate(125.2px, 255px); }
-      21.43% { transform: translate(125.2px, 255px); }
-      28.57% { transform: translate(125.2px, 255px); }
-      35.71% { transform: translate(125.2px, 255px); }
-      42.86% { transform: translate(125.2px, 255px); }
-      50.0% { transform: translate(125.2px, 255px); }
-      57.14% { transform: translate(125.2px, 255px); }
-      64.29% { transform: translate(125.2px, 255px); }
-      71.43% { transform: translate(125.2px, 255px); }
-      78.57% { transform: translate(125.2px, 255px); }
-      85.71% { transform: translate(125.2px, 255px); }
-      92.86% { transform: translate(125.2px, 255px); }
-      100.0% { transform: translate(125.2px, 255px); }
+      0.0% { transform: translate(305.3px, 255px); }
+      2.94% { transform: translate(307.1px, 255px); }
+      5.88% { transform: translate(309.2px, 255px); }
+      8.82% { transform: translate(311.1px, 255px); }
+      11.76% { transform: translate(313.3px, 255px); }
+      14.71% { transform: translate(315.9px, 255px); }
+      17.65% { transform: translate(318.5px, 255px); }
+      20.59% { transform: translate(318.8px, 255px); }
+      23.53% { transform: translate(320.1px, 255px); }
+      26.47% { transform: translate(324.0px, 255px); }
+      29.41% { transform: translate(324.2px, 255px); }
+      32.35% { transform: translate(326.3px, 255px); }
+      35.29% { transform: translate(328.0px, 255px); }
+      38.24% { transform: translate(329.1px, 255px); }
+      41.18% { transform: translate(331.3px, 255px); }
+      44.12% { transform: translate(333.1px, 255px); }
+      47.06% { transform: translate(334.6px, 255px); }
+      50.0% { transform: translate(336.5px, 255px); }
+      52.94% { transform: translate(336.7px, 255px); }
+      55.88% { transform: translate(336.8px, 255px); }
+      58.82% { transform: translate(336.8px, 255px); }
+      61.76% { transform: translate(336.8px, 255px); }
+      64.71% { transform: translate(336.8px, 255px); }
+      67.65% { transform: translate(336.8px, 255px); }
+      70.59% { transform: translate(336.8px, 255px); }
+      73.53% { transform: translate(336.8px, 255px); }
+      76.47% { transform: translate(336.8px, 255px); }
+      79.41% { transform: translate(336.8px, 255px); }
+      82.35% { transform: translate(336.8px, 255px); }
+      85.29% { transform: translate(336.8px, 255px); }
+      88.24% { transform: translate(336.8px, 255px); }
+      91.18% { transform: translate(336.8px, 255px); }
+      94.12% { transform: translate(336.8px, 255px); }
+      97.06% { transform: translate(336.8px, 255px); }
+      100.0% { transform: translate(336.8px, 255px); }
     }
     @keyframes p-drift-0 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-0 { animation: p-drift-0 0.6s linear infinite; }
+    .p-node-0 { animation: p-drift-0 1.3s linear infinite; }
     @keyframes p-drift-1 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-1 { animation: p-drift-1 0.6s linear infinite; }
+    .p-node-1 { animation: p-drift-1 1.3s linear infinite; }
     @keyframes p-drift-2 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-2 { animation: p-drift-2 0.6s linear infinite; }
+    .p-node-2 { animation: p-drift-2 1.3s linear infinite; }
     @keyframes p-drift-3 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-3 { animation: p-drift-3 0.6s linear infinite; }
+    .p-node-3 { animation: p-drift-3 1.3s linear infinite; }
     @keyframes p-drift-4 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-4 { animation: p-drift-4 0.6s linear infinite; }
+    .p-node-4 { animation: p-drift-4 1.3s linear infinite; }
     @keyframes p-drift-5 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-5 { animation: p-drift-5 0.6s linear infinite; }
+    .p-node-5 { animation: p-drift-5 1.3s linear infinite; }
     @keyframes p-drift-6 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-6 { animation: p-drift-6 0.6s linear infinite; }
+    .p-node-6 { animation: p-drift-6 1.3s linear infinite; }
     @keyframes p-drift-7 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-7 { animation: p-drift-7 0.6s linear infinite; }
+    .p-node-7 { animation: p-drift-7 1.3s linear infinite; }
     @keyframes p-drift-8 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-8 { animation: p-drift-8 0.6s linear infinite; }
+    .p-node-8 { animation: p-drift-8 1.3s linear infinite; }
     @keyframes p-drift-9 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-9 { animation: p-drift-9 0.6s linear infinite; }
+    .p-node-9 { animation: p-drift-9 1.3s linear infinite; }
     @keyframes p-drift-10 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-10 { animation: p-drift-10 0.6s linear infinite; }
+    .p-node-10 { animation: p-drift-10 1.3s linear infinite; }
     @keyframes p-drift-11 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-11 { animation: p-drift-11 0.6s linear infinite; }
+    .p-node-11 { animation: p-drift-11 1.3s linear infinite; }
     @keyframes p-drift-12 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-12 { animation: p-drift-12 0.6s linear infinite; }
+    .p-node-12 { animation: p-drift-12 1.3s linear infinite; }
     @keyframes p-drift-13 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-13 { animation: p-drift-13 0.6s linear infinite; }
+    .p-node-13 { animation: p-drift-13 1.3s linear infinite; }
     @keyframes p-drift-14 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-14 { animation: p-drift-14 0.6s linear infinite; }
+    .p-node-14 { animation: p-drift-14 1.3s linear infinite; }
     @keyframes p-drift-15 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-15 { animation: p-drift-15 0.6s linear infinite; }
+    .p-node-15 { animation: p-drift-15 1.3s linear infinite; }
     @keyframes p-drift-16 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-16 { animation: p-drift-16 0.6s linear infinite; }
+    .p-node-16 { animation: p-drift-16 1.3s linear infinite; }
     @keyframes p-drift-17 {
       0.0%, 100.0% { opacity: 0; }
     }
-    .p-node-17 { animation: p-drift-17 0.6s linear infinite; }
+    .p-node-17 { animation: p-drift-17 1.3s linear infinite; }
     @keyframes score-d100 {
       0.0%, 100.0% { transform: translateY(-0px); }
     }
@@ -139,7 +179,8 @@
       0.0%, 100.0% { transform: translateY(-0px); }
     }
     @keyframes score-d1 {
-      0.0%, 100.0% { transform: translateY(-0px); }
+      0.0%, 52.94% { transform: translateY(-0px); }
+      55.88%, 100.0% { transform: translateY(-12px); }
     }
     @keyframes heart-life-1 {
       0.0%, 100.0% { opacity: 1; }
@@ -150,6 +191,8 @@
     @keyframes heart-life-3 {
       0.0%, 100.0% { opacity: 1; }
     }
+    @keyframes b0 { 0%, 55.88% { fill: #39d353; opacity: 1; } 55.900000000000006%, 100% { opacity: 0; } }
+    .b0 { fill: #39d353; animation: b0 1.3s linear infinite; }
   </style>
   <defs>
     <g id="paddle-graphic">
@@ -158,48 +201,48 @@
     <clipPath id="score-clip"><rect x="0" y="0" width="30" height="12" /></clipPath>
   </defs>
   <rect class="bg" width="100%" height="100%" />
-  <rect x="593.5" y="60.7" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.0s;" />
-  <rect x="270.9" y="249.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.3s;" />
-  <rect x="193.6" y="205.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.6s;" />
-  <rect x="105.7" y="81.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.9s;" />
-  <rect x="332.7" y="214.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.2s;" />
-  <rect x="630.3" y="247.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.5s;" />
-  <rect x="115.1" y="40.9" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.8s;" />
-  <rect x="606.6" y="101.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.0s;" />
-  <rect x="174.3" y="183.3" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.3s;" />
-  <rect x="289.8" y="243.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.6s;" />
-  <rect x="266.6" y="234.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.9s;" />
-  <rect x="217.1" y="266.0" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.2s;" />
-  <rect x="137.8" y="47.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.5s;" />
-  <rect x="46.3" y="266.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.8s;" />
-  <rect x="272.8" y="230.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.0s;" />
-  <rect x="463.6" y="236.4" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.3s;" />
-  <rect x="208.3" y="192.3" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.6s;" />
-  <rect x="314.1" y="117.7" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.9s;" />
-  <rect x="345.4" y="86.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.2s;" />
-  <rect x="530.9" y="62.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.5s;" />
-  <rect x="522.6" y="47.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.8s;" />
-  <rect x="372.9" y="79.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.0s;" />
-  <rect x="401.1" y="264.7" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.3s;" />
-  <rect x="414.9" y="152.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.6s;" />
-  <rect x="121.3" y="244.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.9s;" />
-  <rect x="47.1" y="263.0" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.2s;" />
-  <rect x="253.2" y="239.8" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.5s;" />
-  <rect x="276.2" y="132.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.8s;" />
-  <rect x="239.0" y="235.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.0s;" />
-  <rect x="626.2" y="187.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.3s;" />
-  <rect x="513.2" y="37.4" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.6s;" />
-  <rect x="64.3" y="41.4" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.9s;" />
-  <rect x="137.6" y="201.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.2s;" />
-  <rect x="594.9" y="234.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.5s;" />
-  <rect x="278.6" y="54.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.8s;" />
+  <rect x="30.2" y="40.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.0s;" />
+  <rect x="305.4" y="111.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.3s;" />
+  <rect x="572.1" y="62.1" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.6s;" />
+  <rect x="201.5" y="242.4" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.9s;" />
+  <rect x="238.6" y="254.3" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.2s;" />
+  <rect x="603.7" y="5.3" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.5s;" />
+  <rect x="581.7" y="9.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.8s;" />
+  <rect x="436.0" y="77.3" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.0s;" />
+  <rect x="291.1" y="211.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.3s;" />
+  <rect x="427.6" y="93.5" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.6s;" />
+  <rect x="522.5" y="122.5" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.9s;" />
+  <rect x="307.0" y="216.7" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.2s;" />
+  <rect x="567.2" y="174.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.5s;" />
+  <rect x="447.2" y="13.4" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.8s;" />
+  <rect x="393.5" y="195.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.0s;" />
+  <rect x="414.1" y="167.8" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.3s;" />
+  <rect x="295.9" y="136.1" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.6s;" />
+  <rect x="131.3" y="203.3" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.9s;" />
+  <rect x="607.8" y="137.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.2s;" />
+  <rect x="217.0" y="60.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.5s;" />
+  <rect x="275.0" y="58.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.8s;" />
+  <rect x="21.4" y="11.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.0s;" />
+  <rect x="483.3" y="113.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 0.3s;" />
+  <rect x="205.5" y="196.6" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.6s;" />
+  <rect x="241.2" y="167.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.9s;" />
+  <rect x="28.1" y="255.1" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 1.2s;" />
+  <rect x="548.4" y="234.8" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 1.5s;" />
+  <rect x="325.7" y="66.3" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.8s;" />
+  <rect x="258.7" y="61.7" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 0.0s;" />
+  <rect x="445.8" y="11.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 0.3s;" />
+  <rect x="88.0" y="49.0" width="2" height="2" fill="#ffffff" style="animation: star-twinkle 1.5s ease-in-out infinite 0.6s;" />
+  <rect x="369.9" y="123.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 1.9s ease-in-out infinite 0.9s;" />
+  <rect x="330.0" y="250.9" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.3s ease-in-out infinite 1.2s;" />
+  <rect x="623.9" y="125.0" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 2.7s ease-in-out infinite 1.5s;" />
+  <rect x="157.7" y="22.2" width="1" height="1" fill="#ffffff" style="animation: star-twinkle 3.1s ease-in-out infinite 1.8s;" />
   <text class="score-txt" x="16" y="18">SCORE:</text>
   <g transform="translate(62, 8)" clip-path="url(#score-clip)">
     <g class="roll-d100"><text class="score-txt" x="0" y="10"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="12">1</tspan><tspan x="0" dy="12">2</tspan><tspan x="0" dy="12">3</tspan><tspan x="0" dy="12">4</tspan><tspan x="0" dy="12">5</tspan><tspan x="0" dy="12">6</tspan><tspan x="0" dy="12">7</tspan><tspan x="0" dy="12">8</tspan><tspan x="0" dy="12">9</tspan></text></g>
     <g class="roll-d10"><text class="score-txt" x="7" y="10"><tspan x="7" dy="0">0</tspan><tspan x="7" dy="12">1</tspan><tspan x="7" dy="12">2</tspan><tspan x="7" dy="12">3</tspan><tspan x="7" dy="12">4</tspan><tspan x="7" dy="12">5</tspan><tspan x="7" dy="12">6</tspan><tspan x="7" dy="12">7</tspan><tspan x="7" dy="12">8</tspan><tspan x="7" dy="12">9</tspan></text></g>
     <g class="roll-d1"><text class="score-txt" x="14" y="10"><tspan x="14" dy="0">0</tspan><tspan x="14" dy="12">1</tspan><tspan x="14" dy="12">2</tspan><tspan x="14" dy="12">3</tspan><tspan x="14" dy="12">4</tspan><tspan x="14" dy="12">5</tspan><tspan x="14" dy="12">6</tspan><tspan x="14" dy="12">7</tspan><tspan x="14" dy="12">8</tspan><tspan x="14" dy="12">9</tspan></text></g>
   </g>
-  <text class="score-txt" x="84" y="18">/0</text>
+  <text class="score-txt" x="84" y="18">/1</text>
   <path class="heart heart-1" d="M 576 19 L 571 14 L 571 12 L 574 9 L 576 12 L 578 9 L 581 12 L 581 14 Z" />
   <path class="heart heart-2" d="M 592 19 L 587 14 L 587 12 L 590 9 L 592 12 L 594 9 L 597 12 L 597 14 Z" />
   <path class="heart heart-3" d="M 608 19 L 603 14 L 603 12 L 606 9 L 608 12 L 610 9 L 613 12 L 613 14 Z" />
@@ -210,6 +253,7 @@
   <rect class="empty-cell" x="17.0" y="81.0" width="606.0" height="11.0" />
   <rect class="empty-cell" x="17.0" y="94.0" width="606.0" height="11.0" />
   <rect class="empty-cell" x="17.0" y="107.0" width="606.0" height="11.0" />
+  <rect class="b0" x="17.0" y="107.0" width="606.0" height="11.0" />
   <g class="p-node-0"><rect x="-1" y="-1" width="2" height="2" fill="currentColor" /></g>
   <g class="p-node-1"><rect x="-1" y="-1" width="2" height="2" fill="currentColor" /></g>
   <g class="p-node-2"><rect x="-1" y="-1" width="2" height="2" fill="currentColor" /></g>
